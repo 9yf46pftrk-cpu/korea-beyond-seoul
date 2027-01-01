@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TODO: replace https://example.com with the real SITE_URL when a domain is connected. -->
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Beyond Seoul</title>
+    <link>https://example.com/</link>
+    <description>Practical English guides to Busan, Jeju, Gangneung, and regional travel in South Korea.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0900</lastBuildDate>
+    <atom:link href="https://example.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Busan in 2 Days: A Route That Doesn't Waste Half of It on the Subway</title>
+      <link>https://example.com/articles/busan-2-day-itinerary.html</link>
+      <guid isPermaLink="true">https://example.com/articles/busan-2-day-itinerary.html</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0900</pubDate>
+      <category>Busan</category>
+      <description>Gamcheon and Jagalchi in the west, Haeundae and Gwangalli in the east — how to sequence Busan's two halves in two days, where to stay, and what the weekend costs.</description>
+    </item>
+    <item>
+      <title>Jeju Without a Rental Car: Buses, Bases, and a Route That Works</title>
+      <link>https://example.com/articles/jeju-without-a-car.html</link>
+      <guid isPermaLink="true">https://example.com/articles/jeju-without-a-car.html</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0900</pubDate>
+      <category>Jeju</category>
+      <description>Everyone says you need a car on Jeju. You don't — but you do need the right base towns and a realistic sense of bus times. The full car-free playbook.</description>
+    </item>
+  </channel>
+</rss>

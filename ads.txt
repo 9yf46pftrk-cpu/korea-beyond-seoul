@@ -1,0 +1,4 @@
+# ads.txt — NOT ACTIVE YET.
+# TODO: after AdSense approval, replace pub-XXXXXXXXXXXXXXXX with the real
+# publisher ID and remove the leading "# " so the line below becomes active.
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
